@@ -1,0 +1,1096 @@
+{
+  "testId": "novi_written_english_v1",
+  "version": "1.0.0",
+  "status": "Draft, course team review and pilot required",
+  "title": "Novi English Level Test",
+  "subtitle": "An informal written English placement estimate",
+  "description": "Original sample questions intended to explore grammar, vocabulary, reading and everyday language use. Not an official CEFR exam. It does not assess speaking, listening or extended writing.",
+  "questionCount": 40,
+  "estimatedMinutes": {
+    "min": 15,
+    "max": 25
+  },
+  "bands": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "reading",
+    "usage"
+  ],
+  "presentation": {
+    "order": "band_ascending",
+    "shuffleOptions": true,
+    "notSureOptionId": "NS",
+    "notSureLabel": "Not sure",
+    "allowReview": true,
+    "mandatoryTimer": false
+  },
+  "draftScoring": {
+    "pointsCorrect": 1,
+    "pointsOther": 0,
+    "questionsPerBand": 8,
+    "passThresholdPerBand": 5,
+    "minAttemptedForEstimate": 32,
+    "limitedEvidenceNotSureAbove": 8,
+    "method": "highest consecutive passed band starting at A1; conservative fallback; teacher review for irregular profile; no C2 claim"
+  },
+  "securityNotice": "This is a server only source. Do not send correctOptionId or explanation to the browser before submission. Store selected option IDs, never rely on shuffled positions.",
+  "questions": [
+    {
+      "id": "NV01",
+      "intendedBand": "A1",
+      "skill": "grammar",
+      "stem": "My sister ___ a student.",
+      "options": [
+        {
+          "id": "A",
+          "text": "am"
+        },
+        {
+          "id": "B",
+          "text": "is"
+        },
+        {
+          "id": "C",
+          "text": "are"
+        },
+        {
+          "id": "D",
+          "text": "be"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Use is with a singular third person subject."
+    },
+    {
+      "id": "NV02",
+      "intendedBand": "A1",
+      "skill": "grammar",
+      "stem": "I have two friends. ___ names are May and Lin.",
+      "options": [
+        {
+          "id": "A",
+          "text": "They"
+        },
+        {
+          "id": "B",
+          "text": "Them"
+        },
+        {
+          "id": "C",
+          "text": "Their"
+        },
+        {
+          "id": "D",
+          "text": "There"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Their shows possession for more than one person."
+    },
+    {
+      "id": "NV03",
+      "intendedBand": "A1",
+      "skill": "vocabulary",
+      "stem": "Which word means the opposite of early?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Late"
+        },
+        {
+          "id": "B",
+          "text": "Fast"
+        },
+        {
+          "id": "C",
+          "text": "Open"
+        },
+        {
+          "id": "D",
+          "text": "Near"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Late is the opposite of early."
+    },
+    {
+      "id": "NV04",
+      "intendedBand": "A1",
+      "skill": "vocabulary",
+      "stem": "You use a ___ to write on paper.",
+      "options": [
+        {
+          "id": "A",
+          "text": "cup"
+        },
+        {
+          "id": "B",
+          "text": "door"
+        },
+        {
+          "id": "C",
+          "text": "chair"
+        },
+        {
+          "id": "D",
+          "text": "pen"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A pen is used for writing."
+    },
+    {
+      "id": "NV05",
+      "intendedBand": "A1",
+      "skill": "reading",
+      "stem": "What time does the English club meet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "At nine in the morning"
+        },
+        {
+          "id": "B",
+          "text": "At four in the afternoon"
+        },
+        {
+          "id": "C",
+          "text": "At seven in the evening"
+        },
+        {
+          "id": "D",
+          "text": "At noon"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The notice gives 4 PM as the meeting time.",
+      "passage": "English Club: We meet on Friday at 4 PM in Room 2. Bring a notebook."
+    },
+    {
+      "id": "NV06",
+      "intendedBand": "A1",
+      "skill": "reading",
+      "stem": "What does Sam need to bring?",
+      "options": [
+        {
+          "id": "A",
+          "text": "His phone"
+        },
+        {
+          "id": "B",
+          "text": "His lunch"
+        },
+        {
+          "id": "C",
+          "text": "His book"
+        },
+        {
+          "id": "D",
+          "text": "His keys"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The message asks Sam to bring his book.",
+      "passage": "Hi Sam, please bring your book to class tomorrow. We have pencils here."
+    },
+    {
+      "id": "NV07",
+      "intendedBand": "A1",
+      "skill": "usage",
+      "stem": "Someone says, “Thank you.” What is a natural reply?",
+      "options": [
+        {
+          "id": "A",
+          "text": "You are welcome."
+        },
+        {
+          "id": "B",
+          "text": "Good night."
+        },
+        {
+          "id": "C",
+          "text": "How old are you?"
+        },
+        {
+          "id": "D",
+          "text": "I am hungry."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "You are welcome is a common response to thanks."
+    },
+    {
+      "id": "NV08",
+      "intendedBand": "A1",
+      "skill": "usage",
+      "stem": "You want to know where the library is. What do you say?",
+      "options": [
+        {
+          "id": "A",
+          "text": "What is your name?"
+        },
+        {
+          "id": "B",
+          "text": "When is your birthday?"
+        },
+        {
+          "id": "C",
+          "text": "How many books are there?"
+        },
+        {
+          "id": "D",
+          "text": "Excuse me, where is the library?"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The final option politely asks for a location."
+    },
+    {
+      "id": "NV09",
+      "intendedBand": "A2",
+      "skill": "grammar",
+      "stem": "We ___ our cousins last weekend.",
+      "options": [
+        {
+          "id": "A",
+          "text": "visit"
+        },
+        {
+          "id": "B",
+          "text": "visiting"
+        },
+        {
+          "id": "C",
+          "text": "visited"
+        },
+        {
+          "id": "D",
+          "text": "visits"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Visited is past simple and matches last weekend."
+    },
+    {
+      "id": "NV10",
+      "intendedBand": "A2",
+      "skill": "grammar",
+      "stem": "There isn't ___ milk left in the fridge.",
+      "options": [
+        {
+          "id": "A",
+          "text": "many"
+        },
+        {
+          "id": "B",
+          "text": "much"
+        },
+        {
+          "id": "C",
+          "text": "a few"
+        },
+        {
+          "id": "D",
+          "text": "several"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Much is used with uncountable nouns such as milk."
+    },
+    {
+      "id": "NV11",
+      "intendedBand": "A2",
+      "skill": "vocabulary",
+      "stem": "If a shop is crowded, it is full of ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "people"
+        },
+        {
+          "id": "B",
+          "text": "windows"
+        },
+        {
+          "id": "C",
+          "text": "quiet"
+        },
+        {
+          "id": "D",
+          "text": "money"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Crowded means filled with people."
+    },
+    {
+      "id": "NV12",
+      "intendedBand": "A2",
+      "skill": "vocabulary",
+      "stem": "I usually take the bus to school. My ___ takes about twenty minutes.",
+      "options": [
+        {
+          "id": "A",
+          "text": "invitation"
+        },
+        {
+          "id": "B",
+          "text": "recipe"
+        },
+        {
+          "id": "C",
+          "text": "journey"
+        },
+        {
+          "id": "D",
+          "text": "shelf"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Journey refers to travelling from one place to another."
+    },
+    {
+      "id": "NV13",
+      "intendedBand": "A2",
+      "skill": "reading",
+      "stem": "When does the shop close on Saturday?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 PM"
+        },
+        {
+          "id": "B",
+          "text": "6 PM"
+        },
+        {
+          "id": "C",
+          "text": "9 AM"
+        },
+        {
+          "id": "D",
+          "text": "8 PM"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The Saturday closing time is 4 PM.",
+      "passage": "Bookshop opening hours: Monday to Friday, 9 AM to 6 PM. Saturday, 9 AM to 4 PM. Closed on Sunday."
+    },
+    {
+      "id": "NV14",
+      "intendedBand": "A2",
+      "skill": "reading",
+      "stem": "Why will Nandar arrive late?",
+      "options": [
+        {
+          "id": "A",
+          "text": "She missed class."
+        },
+        {
+          "id": "B",
+          "text": "She is buying a ticket."
+        },
+        {
+          "id": "C",
+          "text": "She cannot find her friends."
+        },
+        {
+          "id": "D",
+          "text": "Her bus has been delayed."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The message says the bus is running late.",
+      "passage": "Hi everyone. My bus is running late, so I won't be at the cafe until 6:30. Please start without me."
+    },
+    {
+      "id": "NV15",
+      "intendedBand": "A2",
+      "skill": "usage",
+      "stem": "You did not hear someone's name clearly. What is the most polite response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Say it now."
+        },
+        {
+          "id": "B",
+          "text": "Could you say your name again, please?"
+        },
+        {
+          "id": "C",
+          "text": "Your name is wrong."
+        },
+        {
+          "id": "D",
+          "text": "I don't like names."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Could you and please make the request polite."
+    },
+    {
+      "id": "NV16",
+      "intendedBand": "A2",
+      "skill": "usage",
+      "stem": "You have a table booked and arrive at the restaurant. What should you say?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keep your table."
+        },
+        {
+          "id": "B",
+          "text": "Give me all the menus."
+        },
+        {
+          "id": "C",
+          "text": "Hello, I have a reservation under Aye."
+        },
+        {
+          "id": "D",
+          "text": "I buy the restaurant."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "This tells the host that you already have a reservation."
+    },
+    {
+      "id": "NV17",
+      "intendedBand": "B1",
+      "skill": "grammar",
+      "stem": "I ___ this book since Monday, but I haven't finished it yet.",
+      "options": [
+        {
+          "id": "A",
+          "text": "have been reading"
+        },
+        {
+          "id": "B",
+          "text": "read"
+        },
+        {
+          "id": "C",
+          "text": "am reading"
+        },
+        {
+          "id": "D",
+          "text": "will read"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Have been reading describes an ongoing activity that started in the past."
+    },
+    {
+      "id": "NV18",
+      "intendedBand": "B1",
+      "skill": "grammar",
+      "stem": "If we leave early, we ___ the last bus.",
+      "options": [
+        {
+          "id": "A",
+          "text": "caught"
+        },
+        {
+          "id": "B",
+          "text": "catching"
+        },
+        {
+          "id": "C",
+          "text": "would have caught"
+        },
+        {
+          "id": "D",
+          "text": "will catch"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A likely future condition takes if plus present, then will plus base verb."
+    },
+    {
+      "id": "NV19",
+      "intendedBand": "B1",
+      "skill": "vocabulary",
+      "stem": "A reliable teammate is someone who ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "changes plans without telling anyone"
+        },
+        {
+          "id": "B",
+          "text": "can be trusted to do what they agreed"
+        },
+        {
+          "id": "C",
+          "text": "always works alone"
+        },
+        {
+          "id": "D",
+          "text": "never needs to communicate"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Reliable means dependable and trustworthy."
+    },
+    {
+      "id": "NV20",
+      "intendedBand": "B1",
+      "skill": "vocabulary",
+      "stem": "I can't afford that course right now. What does this mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "I have finished the course."
+        },
+        {
+          "id": "B",
+          "text": "I cannot understand the course."
+        },
+        {
+          "id": "C",
+          "text": "I do not have enough money to pay for it."
+        },
+        {
+          "id": "D",
+          "text": "I am not interested in studying."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Afford refers to being able to pay for something."
+    },
+    {
+      "id": "NV21",
+      "intendedBand": "B1",
+      "skill": "reading",
+      "stem": "What did the group do after receiving feedback?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They cancelled the project."
+        },
+        {
+          "id": "B",
+          "text": "They chose a new teacher."
+        },
+        {
+          "id": "C",
+          "text": "They presented it without changes."
+        },
+        {
+          "id": "D",
+          "text": "They improved their first version."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "They made changes to the draft after feedback.",
+      "passage": "The group made a short video about local food. Their first version was too long, so their teacher suggested making the introduction shorter. They revised the video and presented a clearer version the next day."
+    },
+    {
+      "id": "NV22",
+      "intendedBand": "B1",
+      "skill": "reading",
+      "stem": "What does the notice suggest about the club?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It welcomes beginners."
+        },
+        {
+          "id": "B",
+          "text": "It only accepts expert photographers."
+        },
+        {
+          "id": "C",
+          "text": "It offers expensive cameras."
+        },
+        {
+          "id": "D",
+          "text": "It requires everyone to attend daily."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "People who have never taken photographs before are welcome.",
+      "passage": "Our photography club meets twice a month. Bring any device you can use to take photos. You are welcome even if you have never tried photography before. We learn from one another."
+    },
+    {
+      "id": "NV23",
+      "intendedBand": "B1",
+      "skill": "usage",
+      "stem": "A classmate has a good idea, but you want to suggest another option. What is the best reply?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Your idea makes no sense."
+        },
+        {
+          "id": "B",
+          "text": "That's a useful idea. What about trying a shorter video as well?"
+        },
+        {
+          "id": "C",
+          "text": "We will do it my way."
+        },
+        {
+          "id": "D",
+          "text": "I won't discuss the project."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "This acknowledges the idea and offers an alternative respectfully."
+    },
+    {
+      "id": "NV24",
+      "intendedBand": "B1",
+      "skill": "usage",
+      "stem": "You need to postpone a meeting because you are unwell. What is the most appropriate message?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meeting finished. Bye."
+        },
+        {
+          "id": "B",
+          "text": "You must wait for me."
+        },
+        {
+          "id": "C",
+          "text": "I am sorry, but I am unwell today. Could we move our meeting to tomorrow?"
+        },
+        {
+          "id": "D",
+          "text": "I never meet people."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The message explains the change and politely proposes another time."
+    },
+    {
+      "id": "NV25",
+      "intendedBand": "B2",
+      "skill": "grammar",
+      "stem": "If I had checked the schedule, I ___ the workshop.",
+      "options": [
+        {
+          "id": "A",
+          "text": "would not have missed"
+        },
+        {
+          "id": "B",
+          "text": "would not miss"
+        },
+        {
+          "id": "C",
+          "text": "had not missed"
+        },
+        {
+          "id": "D",
+          "text": "would not have been missing"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The third conditional describes an unreal past situation and its imagined consequence."
+    },
+    {
+      "id": "NV26",
+      "intendedBand": "B2",
+      "skill": "grammar",
+      "stem": "The proposal, ___ was developed by two students, received useful feedback.",
+      "options": [
+        {
+          "id": "A",
+          "text": "that"
+        },
+        {
+          "id": "B",
+          "text": "where"
+        },
+        {
+          "id": "C",
+          "text": "whose"
+        },
+        {
+          "id": "D",
+          "text": "which"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Which introduces a nonrestrictive relative clause about the proposal."
+    },
+    {
+      "id": "NV27",
+      "intendedBand": "B2",
+      "skill": "vocabulary",
+      "stem": "The team needs a feasible solution. In this context, feasible means ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "desirable in theory"
+        },
+        {
+          "id": "B",
+          "text": "possible to carry out"
+        },
+        {
+          "id": "C",
+          "text": "likely to be popular"
+        },
+        {
+          "id": "D",
+          "text": "cheap to maintain"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Feasible means practically possible."
+    },
+    {
+      "id": "NV28",
+      "intendedBand": "B2",
+      "skill": "vocabulary",
+      "stem": "The survey results do not account for changes in attendance. Here account for means ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "attribute the change solely to attendance"
+        },
+        {
+          "id": "B",
+          "text": "remove attendance from the report"
+        },
+        {
+          "id": "C",
+          "text": "take into consideration"
+        },
+        {
+          "id": "D",
+          "text": "measure attendance precisely"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Account for means consider or explain something in the analysis."
+    },
+    {
+      "id": "NV29",
+      "intendedBand": "B2",
+      "skill": "reading",
+      "stem": "Why did the organisers change the format?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because the revised format would accommodate more participants' commitments."
+        },
+        {
+          "id": "B",
+          "text": "Because the original full day format was too costly to run."
+        },
+        {
+          "id": "C",
+          "text": "Because the organisers wanted to test recordings instead of meetings."
+        },
+        {
+          "id": "D",
+          "text": "Because participants requested more time for afternoon workshops."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "They responded to specific attendance difficulties, not a general rejection of longer events.",
+      "passage": "Initially the organisers planned a full day event. However, feedback showed that many participants had commitments in the afternoon. They decided to divide the event into two morning sessions, with recordings available to those who could not join."
+    },
+    {
+      "id": "NV30",
+      "intendedBand": "B2",
+      "skill": "reading",
+      "stem": "Which statement best describes the writer's view of the pilot?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It provides strong enough evidence for immediate expansion."
+        },
+        {
+          "id": "B",
+          "text": "It indicates that students were not interested in the programme."
+        },
+        {
+          "id": "C",
+          "text": "It demonstrates that the findings were biased."
+        },
+        {
+          "id": "D",
+          "text": "It showed promise, but more evidence is needed."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The writer notes positive feedback while warning against drawing a firm conclusion.",
+      "passage": "A small pilot gave encouraging results: most participants said they found the activities useful. Nevertheless, the sample was limited, and the programme had run for only one month. The findings should guide the next trial rather than be treated as final proof."
+    },
+    {
+      "id": "NV31",
+      "intendedBand": "B2",
+      "skill": "usage",
+      "stem": "A teammate missed a deadline, and you want to maintain the working relationship. What is the most constructive response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "I think it would be best to complete your work myself."
+        },
+        {
+          "id": "B",
+          "text": "You missed the agreed deadline. Can we discuss what happened and set a realistic date for the next draft?"
+        },
+        {
+          "id": "C",
+          "text": "Please finish as soon as possible. We can ignore the earlier agreement."
+        },
+        {
+          "id": "D",
+          "text": "Let's simply move the deadline for the whole team without discussing why."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "It addresses the problem directly and invites a practical resolution."
+    },
+    {
+      "id": "NV32",
+      "intendedBand": "B2",
+      "skill": "usage",
+      "stem": "Which sentence is most suitable in an email requesting clarification from a course coordinator?",
+      "options": [
+        {
+          "id": "A",
+          "text": "I assume the session is recorded, so I will not attend live."
+        },
+        {
+          "id": "B",
+          "text": "Could you send your entire course policy before I make a decision?"
+        },
+        {
+          "id": "C",
+          "text": "Could you clarify whether the session is recorded and whether attendance is required?"
+        },
+        {
+          "id": "D",
+          "text": "I have understood that attendance is optional, unless you say otherwise."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The sentence is polite, specific and professional."
+    },
+    {
+      "id": "NV33",
+      "intendedBand": "C1",
+      "skill": "grammar",
+      "stem": "Only after the final presentation ___ how much the team had improved.",
+      "options": [
+        {
+          "id": "A",
+          "text": "they realized"
+        },
+        {
+          "id": "B",
+          "text": "did they realize"
+        },
+        {
+          "id": "C",
+          "text": "they had realized"
+        },
+        {
+          "id": "D",
+          "text": "they were realizing"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A fronted limiting phrase such as Only after triggers subject auxiliary inversion."
+    },
+    {
+      "id": "NV34",
+      "intendedBand": "C1",
+      "skill": "grammar",
+      "stem": "The coordinator recommended that the trial ___ extended until sufficient feedback had been collected.",
+      "options": [
+        {
+          "id": "A",
+          "text": "was being"
+        },
+        {
+          "id": "B",
+          "text": "would be"
+        },
+        {
+          "id": "C",
+          "text": "should being"
+        },
+        {
+          "id": "D",
+          "text": "be"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The base form be is appropriate in a mandative subjunctive after recommended that."
+    },
+    {
+      "id": "NV35",
+      "intendedBand": "C1",
+      "skill": "vocabulary",
+      "stem": "To mitigate the risk of learners losing progress, the team added automatic saving. Mitigate most nearly means ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "reduce"
+        },
+        {
+          "id": "B",
+          "text": "prevent altogether"
+        },
+        {
+          "id": "C",
+          "text": "monitor"
+        },
+        {
+          "id": "D",
+          "text": "quantify"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Mitigate means make something less severe or harmful."
+    },
+    {
+      "id": "NV36",
+      "intendedBand": "C1",
+      "skill": "vocabulary",
+      "stem": "The committee reached a tentative conclusion. In this context, tentative means ___.",
+      "options": [
+        {
+          "id": "A",
+          "text": "based exclusively on numerical evidence"
+        },
+        {
+          "id": "B",
+          "text": "unlikely to be disputed"
+        },
+        {
+          "id": "C",
+          "text": "provisional and subject to change"
+        },
+        {
+          "id": "D",
+          "text": "arrived at after lengthy debate"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tentative means not yet definite or final."
+    },
+    {
+      "id": "NV37",
+      "intendedBand": "C1",
+      "skill": "reading",
+      "stem": "What is the author's central argument?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Digital engagement data should be collected only after students complete their assignments."
+        },
+        {
+          "id": "B",
+          "text": "Engagement measures need to be interpreted alongside evidence of learning."
+        },
+        {
+          "id": "C",
+          "text": "The quality of students' work can be inferred from attendance in most circumstances."
+        },
+        {
+          "id": "D",
+          "text": "Learning evaluations should prioritize transferable skills over all contextual information."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The author distinguishes activity metrics from evidence of actual learning.",
+      "passage": "A surge in platform usage may be encouraging, but it tells us little about whether learners are developing transferable skills. Attendance, clicks and time spent can provide useful context; however, these indicators need to be considered alongside the quality of students' work and their ability to apply what they have learned."
+    },
+    {
+      "id": "NV38",
+      "intendedBand": "C1",
+      "skill": "reading",
+      "stem": "What concern does the writer raise about the evaluation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The workshops may have benefited only the most advanced students."
+        },
+        {
+          "id": "B",
+          "text": "The survey questions may have made negative responses difficult to express."
+        },
+        {
+          "id": "C",
+          "text": "The feedback may reflect enthusiasm for the programme's novelty rather than the content."
+        },
+        {
+          "id": "D",
+          "text": "The positive findings might partly reflect who chose to respond."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The writer notes that respondents may not represent all participants.",
+      "passage": "The survey indicates that most respondents valued the workshops. Yet participation in the survey was voluntary, and students who had disengaged from the programme were less likely to respond. Consequently, the reported enthusiasm may not fully represent the experiences of the wider cohort."
+    },
+    {
+      "id": "NV39",
+      "intendedBand": "C1",
+      "skill": "usage",
+      "stem": "Which statement most appropriately communicates a cautious interpretation of preliminary evidence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The findings suggest a possible improvement, although further trials are needed to establish whether it is sustained."
+        },
+        {
+          "id": "B",
+          "text": "The initial improvement will probably be sustained, given that the preliminary evidence is encouraging."
+        },
+        {
+          "id": "C",
+          "text": "Further trials are necessary because the available findings do not suggest any change."
+        },
+        {
+          "id": "D",
+          "text": "The results justify extending the programme to all participants while evidence is collected."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "It acknowledges the evidence while avoiding an unjustified conclusion."
+    },
+    {
+      "id": "NV40",
+      "intendedBand": "C1",
+      "skill": "usage",
+      "stem": "A colleague argues that more features will improve the platform. Which reply offers a nuanced counterpoint?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Additional features are desirable provided they increase the platform's range of activities."
+        },
+        {
+          "id": "B",
+          "text": "Features should be limited to those already used by most learners."
+        },
+        {
+          "id": "C",
+          "text": "Additional features may be useful, but their value depends on whether they solve a genuine learner need without increasing complexity."
+        },
+        {
+          "id": "D",
+          "text": "User preferences should determine every feature regardless of the platform's learning objectives."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "This concedes potential value while explaining a relevant qualification."
+    }
+  ]
+}

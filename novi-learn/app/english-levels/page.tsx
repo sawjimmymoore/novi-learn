@@ -1,0 +1,4 @@
+import Link from "next/link"; import Shell from "../../components/Shell";
+export const metadata={alternates:{canonical:"/english-levels"},title:"Understand English Levels: Novi Learn"};
+const l=[["A1 Beginner","Basic expressions and simple written language for familiar situations."],["A2 Elementary","Short messages, everyday situations and familiar topics."],["B1 Intermediate","Connected texts, explanations and opinions on familiar subjects."],["B2 Upper intermediate","Detailed information and different viewpoints."],["C1 Advanced","More complex written English and nuanced vocabulary."]];
+export default function Page(){return <Shell><section className="wrap levels"><h1>Understand English levels.</h1><p>These are informal summaries, not official CEFR descriptors. Our test covers written skills only.</p>{l.map(([a,b])=><div key={a}><h2>{a}</h2><p>{b}</p></div>)}<Link className="btn" href="/english-test">Find my English level</Link></section></Shell>}

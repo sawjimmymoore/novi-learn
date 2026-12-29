@@ -1,0 +1,3 @@
+import Link from "next/link";
+const s=[["Check your level","Take the free test and see your written English estimate.","/english-test","Start the test"],["Tell us about you","Send a short inquiry with your preferred batch and questions.","/contact","Send an inquiry"],["Confirm your place","The course team confirms placement, dates and fees before you decide.","/courses/project-based-english","Read about the course"]];
+export default function Join(){return <section className="frame"><h2>How to <em>join.</em></h2><ol className="join">{s.map(([a,b,h,c],i)=><li key={a}><span>{i+1}</span><h3>{a}</h3><p>{b}</p><Link href={h}>{c}</Link></li>)}</ol></section>}

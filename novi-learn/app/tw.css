@@ -1,0 +1,8 @@
+/* Utilities only, no reset, so the existing styles stay as they are. */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@theme {
+  --color-navy:#0B2E4F; --color-header-muted:#9BB0C4; --color-parchment-100:#F4F7FB; --color-muted-foreground:#536B80;
+  --color-primary-300:#9CC5E6; --color-primary-400:#FFC83D; --color-primary-500:#1F5D86; --color-primary-600:#0B2E4F;
+}
+:root{--primary-400:255 200 61;--primary-500:31 93 134;--accent-warm:#FFC83D}
